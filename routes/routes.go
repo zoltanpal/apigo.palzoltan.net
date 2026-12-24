@@ -22,7 +22,7 @@ func SetupRoutes(r *gin.Engine, cfg config.Config) {
 			"http://127.0.0.1:3000",
 			"https://palzoltan.net",
 			"https://pow.palzoltan.net",
-			"https://devpow.palzoltan.net",
+			"http://devpow.palzoltan.net",
 		},
 		AllowMethods:     []string{"GET"}, // "PUT", "DELETE", "PATCH", "POST",  "OPTIONS"
 		AllowHeaders:     []string{"Origin", "Content-Type", "Authorization"},
@@ -40,8 +40,8 @@ func SetupRoutes(r *gin.Engine, cfg config.Config) {
 	protected.GET("/pow/count_sentiments", handlers.CountSentiments)
 	protected.GET("/pow/top_feeds", handlers.TopFeeds)
 	protected.GET("/pow/bias_detection", handlers.BiasDetection)
+	protected.GET("/pow/media_polarization", handlers.MediaPolarization)
 	protected.GET("/pow/correlation_between_sources_avg_compound", handlers.CorrelationBetweenSourcesAvgCompound)
 	protected.GET("/pow/word_co_occurences", handlers.WordCoOccurrences)
-	protected.GET("/pow/phrase_frequency_trends", handlers.PhraseFrequencyTrends)
-	protected.GET("/pow/overall_statistics", handlers.OverallStatistics)
+	// protected.GET("/pow/rss_reader", handlers.RssReader)
 }
