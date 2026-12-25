@@ -43,5 +43,6 @@ func SetupRoutes(r *gin.Engine, cfg config.Config) {
 	protected.GET("/pow/media_polarization", handlers.MediaPolarization)
 	protected.GET("/pow/correlation_between_sources_avg_compound", handlers.CorrelationBetweenSourcesAvgCompound)
 	protected.GET("/pow/word_co_occurences", handlers.WordCoOccurrences)
+	protected.GET("/pow/overal_statistics", handlers.OveralStatistics)
 	// protected.GET("/pow/rss_reader", handlers.RssReader)
 }
